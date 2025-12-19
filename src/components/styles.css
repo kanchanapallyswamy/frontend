@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.header {
+  padding: 20px;
+  background: linear-gradient(to right, #6c63ff, #8e6cff);
+  color: white;
+}
+
+.layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 300px;
+  padding: 20px;
+  background: white;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #f8f9ff;
+}
+
+.card, .age {
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #eef1ff;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card.active {
+  background: #6c63ff;
+  color: white;
+}
+
+.age.active {
+  background: #22c55e;
+  color: white;
+}
+
+.badge {
+  background: #6c63ff;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 50%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+thead {
+  background: #6c63ff;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+}
